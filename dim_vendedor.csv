@@ -1,0 +1,21 @@
+id_vendedor,nombre_vendedor,rut,digito_verificador,sucursal,ciudad_vendedor,salario,fecha_contratacion,tiene_seguro
+1,Angelo Reyes,15202210,6,Angol,Victoria,469199,2022-11-21,True
+2,Nicolás Torres,14800144,0,Villarrica,Victoria,515260,2022-01-01,False
+3,Camilo Muñoz,17330827,7,Angol,Pucón,547946,2022-03-30,False
+4,Fernanda Soto,21610982,5,Villarrica,Padre Las Casas,672560,2022-10-15,True
+5,Javiera Sepúlveda,17224389,2,Villarrica,Pucón,503790,2023-05-18,True
+6,Matías Herrera,15501583,4,Villarrica,Nueva Imperial,673407,2023-09-15,True
+7,Constanza Vidal,21572333,5,Angol,Temuco,634842,2022-06-28,False
+8,Ignacio Paredes,14606274,0,Temuco Centro,Lautaro,640479,2023-08-02,True
+9,Valentina Molina,10522452,9,Angol,Temuco,516180,2020-10-19,True
+10,Diego Cárdenas,13959345,K,Villarrica,Pucón,650725,2024-05-13,True
+11,Francisca Bravo,20151806,K,Angol,Pucón,645042,2020-11-10,False
+12,Sebastián Concha,22802433,9,Temuco Norte,Loncoche,642387,2020-06-06,False
+13,Antonia Riquelme,15274512,4,Temuco Norte,Padre Las Casas,463586,2023-08-23,True
+14,Tomás Fuentes,18372568,6,Temuco Centro,Victoria,586466,2022-11-26,False
+15,Josefa Morales,13599894,4,Angol,Angol,514297,2023-06-07,True
+16,Cristóbal Vera,24308050,7,Temuco Norte,Nueva Imperial,496027,2020-05-31,False
+17,Martina Alarcón,21204492,1,Villarrica,Victoria,532578,2021-12-12,True
+18,Benjamín Rojas,23316015,8,Temuco Norte,Padre Las Casas,555371,2022-01-10,True
+19,Catalina Pizarro,13971774,7,Temuco Centro,Pucón,740466,2024-06-06,False
+20,Vicente Salazar,17841768,8,Temuco Norte,Traiguén,495201,2024-07-03,True

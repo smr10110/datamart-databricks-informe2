@@ -1,0 +1,41 @@
+id_producto,nombre_producto,sku_producto,categoria,descripcion,peso
+1,Gaseosa Cola 500ml,SKU-1001,Bebidas,Producto de categoría Bebidas.,1389
+2,Jugo Naranja 1L,SKU-1002,Bebidas,Producto de categoría Bebidas.,308
+3,Agua Mineral 1.5L,SKU-1003,Bebidas,Producto de categoría Bebidas.,131
+4,Bebida Limón 500ml,SKU-1004,Bebidas,Producto de categoría Bebidas.,1598
+5,Néctar Durazno 1L,SKU-1005,Bebidas,Producto de categoría Bebidas.,643
+6,Agua Saborizada 600ml,SKU-1006,Bebidas,Producto de categoría Bebidas.,581
+7,Gaseosa Lima 500ml,SKU-1007,Bebidas,Producto de categoría Bebidas.,537
+8,Bebida Energética 250ml,SKU-1008,Bebidas,Producto de categoría Bebidas.,365
+9,Papas Fritas 150g,SKU-1009,Snacks,Producto de categoría Snacks.,1588
+10,Galletas Vainilla 200g,SKU-1010,Snacks,Producto de categoría Snacks.,289
+11,Maní Salado 100g,SKU-1011,Snacks,Producto de categoría Snacks.,1465
+12,Galletas Chocolate 180g,SKU-1012,Snacks,Producto de categoría Snacks.,1596
+13,Palomitas 80g,SKU-1013,Snacks,Producto de categoría Snacks.,1907
+14,Barrita Cereal 30g,SKU-1014,Snacks,Producto de categoría Snacks.,1196
+15,Tostadas Integrales 200g,SKU-1015,Snacks,Producto de categoría Snacks.,258
+16,Chips Maíz 120g,SKU-1016,Snacks,Producto de categoría Snacks.,1289
+17,Leche Entera 1L,SKU-1017,Lácteos,Producto de categoría Lácteos.,944
+18,Yogurt Natural 200g,SKU-1018,Lácteos,Producto de categoría Lácteos.,145
+19,Queso Mantecoso 200g,SKU-1019,Lácteos,Producto de categoría Lácteos.,141
+20,Leche Semidescremada 1L,SKU-1020,Lácteos,Producto de categoría Lácteos.,271
+21,Yogurt Frutilla 150g,SKU-1021,Lácteos,Producto de categoría Lácteos.,527
+22,Mantequilla 200g,SKU-1022,Lácteos,Producto de categoría Lácteos.,556
+23,Queso Laminado 150g,SKU-1023,Lácteos,Producto de categoría Lácteos.,1114
+24,Crema Leche 200ml,SKU-1024,Lácteos,Producto de categoría Lácteos.,1312
+25,Jabón Tocador 100g,SKU-1025,Aseo,Producto de categoría Aseo.,134
+26,Shampoo 400ml,SKU-1026,Aseo,Producto de categoría Aseo.,1229
+27,Detergente 1kg,SKU-1027,Aseo,Producto de categoría Aseo.,487
+28,Papel Higiénico 4un,SKU-1028,Aseo,Producto de categoría Aseo.,1546
+29,Suavizante 500ml,SKU-1029,Aseo,Producto de categoría Aseo.,1410
+30,Pasta Dental 100g,SKU-1030,Aseo,Producto de categoría Aseo.,1516
+31,Jabón Loza 500ml,SKU-1031,Aseo,Producto de categoría Aseo.,1196
+32,Desodorante 150ml,SKU-1032,Aseo,Producto de categoría Aseo.,939
+33,Arroz Largo 1kg,SKU-1033,Abarrotes,Producto de categoría Abarrotes.,531
+34,Fideos Spaghetti 500g,SKU-1034,Abarrotes,Producto de categoría Abarrotes.,999
+35,Aceite Vegetal 1L,SKU-1035,Abarrotes,Producto de categoría Abarrotes.,1286
+36,Azúcar Blanca 1kg,SKU-1036,Abarrotes,Producto de categoría Abarrotes.,649
+37,Harina Sin Polvos 1kg,SKU-1037,Abarrotes,Producto de categoría Abarrotes.,1737
+38,Sal Fina 1kg,SKU-1038,Abarrotes,Producto de categoría Abarrotes.,1860
+39,Café Instantáneo 100g,SKU-1039,Abarrotes,Producto de categoría Abarrotes.,93
+40,Té Negro 20un,SKU-1040,Abarrotes,Producto de categoría Abarrotes.,1634
